@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proyectos | Javier</title>
+  <meta name="description" content="Proyectos de Javier: IA local, automatización, desarrollo web y herramientas creadas por cuenta propia.">
+  <meta name="theme-color" content="#141416">
+  <meta property="og:title" content="Proyectos | Javier">
+  <meta property="og:description" content="Mis proyectos de código, automatizaciones e ideas locas.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141416'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='38' fill='%23a463ff'%3EJ%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Manrope:wght@400;600&display=swap">
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- Navegación Bootstrap -->
+  <header class="navbar navbar-expand-md sticky-top navbar-glass border-bottom">
+    <div class="container py-1">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold fs-4" href="index.html" aria-label="Javier, inicio">
+        <img src="assets/logo.webp" alt="" width="38" height="38" class="rounded-2" onerror="this.classList.add('d-none')">
+        <span>Javier</span>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navPrincipal" aria-controls="navPrincipal" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <nav class="collapse navbar-collapse" id="navPrincipal" aria-label="Principal">
+        <ul class="navbar-nav ms-auto gap-md-3 pt-2 pt-md-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#sobre-mi">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#redes">Redes</a></li>
+          <li class="nav-item"><a class="nav-link active" href="proyectos.html" aria-current="page">Proyectos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-grow-1">
+    <!-- Hero Proyectos -->
+    <section class="hero-section hero-projects border-bottom py-5">
+      <div class="container py-lg-5">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-8">
+            <span class="badge rounded-pill badge-kaos badge-display text-uppercase px-3 py-2 mb-3">Laboratorio &amp; Código</span>
+            <h1 class="display-2 fw-bold lh-1 mb-3">PROYECTOS</h1>
+            <p class="lead text-secondary mb-4">Experimentos con inteligencia artificial local, automatizaciones multimedia y herramientas construidas para aprender y crear comodidades a medida.</p>
+            <div class="d-flex flex-wrap gap-3">
+              <a class="btn btn-kaos-solid btn-lg px-4" href="https://github.com/javirx" target="_blank" rel="noopener">Ver mi GitHub</a>
+              <a class="btn btn-outline-light btn-lg px-4 text-uppercase fw-bold" href="index.html">Volver al inicio</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grid de Proyectos -->
+    <section class="py-5 border-bottom" id="proyectos">
+      <div class="container py-lg-4">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-4">
+          <h2 class="display-5 fw-bold mb-0">Destacados</h2>
+          <span class="text-secondary">Lo que he estado construyendo últimamente</span>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+          <!-- Proyecto 1: OpenJarvis -->
+          <div class="col">
+            <article class="card h-100 rounded-4 project-card p-2">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="badge rounded-pill badge-kaos badge-display text-uppercase px-3 py-2">IA Local &amp; Escritorio</span>
+                </div>
+                <h3 class="h4 fw-bold mb-2">OpenJarvis</h3>
+                <p class="text-secondary flex-grow-1">Asistente inteligente local con aplicación de escritorio en Tauri, backend en Python e integración directa con modelos locales en Ollama y Hugging Face.</p>
+                <div class="d-flex flex-wrap gap-2 mt-2 mb-3">
+                  <span class="badge text-bg-dark border border-secondary-subtle">Python</span>
+                  <span class="badge text-bg-dark border border-secondary-subtle">Tauri</span>
+                  <span class="badge text-bg-dark border border-secondary-subtle">Ollama</span>
+                  <span class="badge text-bg-dark border border-secondary-subtle">IA Local</span>
+                </div>
+                <div class="pt-2 border-top border-secondary-subtle">
+                  <a href="https://github.com/javirx" target="_blank" rel="noopener" class="text-decoration-none fw-bold small text-uppercase" style="color: var(--kaos-hover); font-family: var(--font-display);">
+                    Ver en GitHub &rarr;
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Proyecto 2: Auto Reels Studio -->
+          <div class="col">
+            <article class="card h-100 rounded-4 project-card p-2">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="badge rounded-pill badge-kaos badge-display text-uppercase px-3 py-2">Automatización &amp; Vídeo</span>
+                </div>
+                <h3 class="h4 fw-bold mb-2">Auto Reels Studio</h3>
+                <p class="text-secondary flex-grow-1">Estudio automatizado en Python para generar, procesar y montar vídeos verticales y reels asistidos por inteligencia artificial.</p>
+                <div class="d-flex flex-wrap gap-2 mt-2 mb-3">
+                  <span class="badge text-bg-dark border border-secondary-subtle">Python</span>
+                  <span class="badge text-bg-dark border border-secondary-subtle">Automatización</span>
+                  <span class="badge text-bg-dark border border-secondary-subtle">Multimedia</span>
+                </div>
+                <div class="pt-2 border-top border-secondary-subtle">
+                  <a href="https://github.com/javirx" target="_blank" rel="noopener" class="text-decoration-none fw-bold small text-uppercase" style="color: var(--kaos-hover); font-family: var(--font-display);">
+                    Ver en GitHub &rarr;
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Proyecto 3: Portafolio Web -->
+          <div class="col">
+            <article class="card h-100 rounded-4 project-card p-2">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="badge rounded-pill badge-kaos badge-display text-uppercase px-3 py-2">Desarrollo Web</span>
+                </div>
+                <h3 class="h4 fw-bold mb-2">Portafolio Personal</h3>
+                <p class="text-secondary flex-grow-1">Web personal rápida, responsiva y en modo oscuro construida con HTML5 y Bootstrap 5, desplegada y versionada en GitHub.</p>
+                <div class="d-flex flex-wrap gap-2 mt-2 mb-3">
+                  <span class="badge text-bg-dark border border-secondary-subtle">HTML5</span>
+                  <span class="badge text-bg-dark border border-secondary-subtle">Bootstrap 5</span>
+                  <span class="badge text-bg-dark border border-secondary-subtle">Git</span>
+                </div>
+                <div class="pt-2 border-top border-secondary-subtle">
+                  <a href="https://github.com/javirx/portofolio_javi" target="_blank" rel="noopener" class="text-decoration-none fw-bold small text-uppercase" style="color: var(--kaos-hover); font-family: var(--font-display);">
+                    Repositorio oficial &rarr;
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- PLANTILLA PARA AÑADIR MÁS PROYECTOS: descomenta y edita este bloque <div class="col">
+          <div class="col">
+            <article class="card h-100 rounded-4 project-card p-2">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="badge rounded-pill badge-kaos badge-display text-uppercase px-3 py-2">Categoría</span>
+                </div>
+                <h3 class="h4 fw-bold mb-2">Nombre del proyecto</h3>
+                <p class="text-secondary flex-grow-1">Descripción breve de lo que hace tu proyecto y por qué lo creaste.</p>
+                <div class="d-flex flex-wrap gap-2 mt-2 mb-3">
+                  <span class="badge text-bg-dark border border-secondary-subtle">Tecnología 1</span>
+                  <span class="badge text-bg-dark border border-secondary-subtle">Tecnología 2</span>
+                </div>
+                <div class="pt-2 border-top border-secondary-subtle">
+                  <a href="https://github.com/javirx" target="_blank" rel="noopener" class="text-decoration-none fw-bold small text-uppercase" style="color: var(--kaos-hover); font-family: var(--font-display);">
+                    Ver proyecto &rarr;
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+          -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Panel GitHub -->
+    <section class="py-5">
+      <div class="container py-lg-3">
+        <div class="card rounded-4 cta-github p-4 p-md-5 text-center">
+          <div class="card-body">
+            <h2 class="display-6 fw-bold mb-3">¿Quieres ver el código o nuevos experimentos?</h2>
+            <p class="text-secondary fs-5 mx-auto mb-4" style="max-width: 54ch;">Voy subiendo repositorios, scripts y actualizaciones conforme avanzo con nuevas ideas en mi perfil de GitHub.</p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+              <a class="btn btn-kaos-solid btn-lg px-4" href="https://github.com/javirx?tab=repositories" target="_blank" rel="noopener">Explorar repositorios</a>
+              <a class="btn btn-outline-light btn-lg px-4 text-uppercase fw-bold" href="index.html#redes">Mis redes</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="border-top py-4 mt-auto">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3 text-secondary small">
+      <div class="d-flex align-items-center gap-2">
+        <img src="assets/logo.webp" alt="" width="28" height="28" class="rounded-2" onerror="this.classList.add('d-none')">
+        <span>&copy; 2026 Javier Revert</span>
+      </div>
+      <span>Hecho con Bootstrap 5</span>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
